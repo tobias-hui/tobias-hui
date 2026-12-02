@@ -11,11 +11,11 @@
 <p align="center">
   <a href="https://arcward.dev"><b>Arcward</b></a>
   &nbsp;·&nbsp;
-  <a href="https://ledgercrate.com"><b>LedgerCrate</b></a>
+  <a href="https://vidcrawl.com"><b>VidCrawl</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://arcops.cc"><b>Arcops</b></a>
   &nbsp;·&nbsp;
   <a href="https://x.com/arcolabsco"><b>X (@arcolabsco)</b></a>
-  &nbsp;·&nbsp;
-  <code>support@arcward.dev</code>
 </p>
 
 <p align="center">

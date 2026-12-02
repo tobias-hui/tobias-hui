@@ -1,10 +1,27 @@
-### KaiKai Hui
+<p align="center">
+  <a href="https://arcward.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-light.svg" />
+      <img alt="KaiKai Hui — Founder at Arco Labs LLC" src="./assets/card-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
 
-Founder at **Arco Labs LLC** — building B2B ecosystem software and autonomous engineering systems.
+<p align="center">
+  <a href="https://arcward.dev"><b>Arcward</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://ledgercrate.com"><b>LedgerCrate</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://x.com/arcolabsco"><b>X (@arcolabsco)</b></a>
+  &nbsp;·&nbsp;
+  <code>support@arcward.dev</code>
+</p>
 
-- **Arcward** ([arcward.dev](https://arcward.dev)) — Security-first B2B apps and cloud-native utilities for Atlassian and QuickBooks Online teams, including [LedgerCrate](https://ledgercrate.com).
-- **Engineering** — TypeScript, Rust, Astro, Postgres, Linux desktop tooling, and agent-native workflows.
-
----
-
-[arcward.dev](https://arcward.dev) · [X (@arcolabsco)](https://x.com/arcolabsco) · `support@arcward.dev`
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tobias-hui/tobias-hui/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tobias-hui/tobias-hui/output/github-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/tobias-hui/tobias-hui/output/github-snake-dark.svg" width="100%" />
+  </picture>
+</p>

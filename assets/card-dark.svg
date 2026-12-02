@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="248" viewBox="0 0 840 248" role="img" aria-label="KaiKai Hui terminal profile">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#11161f"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .dim { fill: #7d8590; font-size: 12.5px; }
+      .prompt { fill: #3fb950; font-size: 13px; font-weight: 600; }
+      .cmd { fill: #e6edf3; font-size: 13px; }
+      .key { fill: #58a6ff; font-size: 13px; font-weight: 600; }
+      .val { fill: #e6edf3; font-size: 13px; }
+      .muted { fill: #8b949e; font-size: 12.5px; }
+      .accent { fill: #39d353; font-size: 13px; font-weight: 600; }
+      .ascii { fill: #39d353; font-size: 12px; font-weight: 600; }
+      .ascii-dim { fill: #26a641; font-size: 12px; }
+    </style>
+  </defs>
+
+  <!-- Window frame -->
+  <rect x="0.5" y="0.5" width="839" height="247" rx="10" fill="url(#bg)" stroke="#30363d"/>
+  <!-- Top bar -->
+  <path d="M1 10.5A9.5 9.5 0 0 1 10.5 1h819A9.5 9.5 0 0 1 839 10.5V34H1V10.5Z" fill="#161b22"/>
+  <line x1="1" y1="34" x2="839" y2="34" stroke="#21262d"/>
+  <!-- Window controls -->
+  <circle cx="20" cy="17.5" r="5" fill="#ff5f56" opacity="0.85"/>
+  <circle cx="38" cy="17.5" r="5" fill="#ffbd2e" opacity="0.85"/>
+  <circle cx="56" cy="17.5" r="5" fill="#27c93f" opacity="0.85"/>
+  <text x="420" y="21.5" text-anchor="middle" class="mono dim">kai@maco: ~/arcward — zsh</text>
+
+  <!-- Left minimal geometric emblem -->
+  <g transform="translate(36, 56)">
+    <rect x="0" y="0" width="144" height="162" rx="8" fill="#0b0f14" stroke="#21262d"/>
+    <text x="72" y="42" text-anchor="middle" class="mono ascii" xml:space="preserve">    /\    </text>
+    <text x="72" y="58" text-anchor="middle" class="mono ascii" xml:space="preserve">   /  \   </text>
+    <text x="72" y="74" text-anchor="middle" class="mono ascii" xml:space="preserve">  / /\ \  </text>
+    <text x="72" y="90" text-anchor="middle" class="mono ascii-dim" xml:space="preserve"> / ____ \ </text>
+    <text x="72" y="106" text-anchor="middle" class="mono ascii-dim" xml:space="preserve">/_/    \_\</text>
+    <line x1="24" y1="124" x2="120" y2="124" stroke="#21262d"/>
+    <text x="72" y="144" text-anchor="middle" class="mono dim">ARCO LABS</text>
+  </g>
+
+  <!-- Right fastfetch readout -->
+  <g transform="translate(208, 66)">
+    <text x="0" y="0" class="mono">
+      <tspan class="prompt">kai@maco</tspan><tspan class="dim"> ~ $ </tspan><tspan class="cmd">whoami --verbose</tspan>
+    </text>
+    <line x1="0" y1="14" x2="596" y2="14" stroke="#21262d"/>
+
+    <text x="0" y="38" class="mono"><tspan class="key">name     </tspan><tspan class="dim">:: </tspan><tspan class="val">KaiKai Hui</tspan><tspan class="muted">  (Founder, Arco Labs LLC)</tspan></text>
+    <text x="0" y="62" class="mono"><tspan class="key">building </tspan><tspan class="dim">:: </tspan><tspan class="accent">Arcward</tspan><tspan class="val"> (arcward.dev)</tspan><tspan class="muted"> · LedgerCrate (QuickBooks Online)</tspan></text>
+    <text x="0" y="86" class="mono"><tspan class="key">focus    </tspan><tspan class="dim">:: </tspan><tspan class="val">B2B Ecosystem Apps (Atlassian / Intuit) &amp; Agent Fleet Infra</tspan></text>
+    <text x="0" y="110" class="mono"><tspan class="key">stack    </tspan><tspan class="dim">:: </tspan><tspan class="val">TypeScript · Rust · Astro · Postgres · Bun · Linux</tspan></text>
+    <text x="0" y="134" class="mono"><tspan class="key">os       </tspan><tspan class="dim">:: </tspan><tspan class="val">Omarchy Linux</tspan><tspan class="muted"> (Arch / Hyprland)</tspan></text>
+    <text x="0" y="158" class="mono"><tspan class="key">contact  </tspan><tspan class="dim">:: </tspan><tspan class="val">support@arcward.dev</tspan><tspan class="muted">  ·  x.com/arcolabsco</tspan></text>
+  </g>
+</svg>
